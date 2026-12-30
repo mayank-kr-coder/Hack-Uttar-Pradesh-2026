@@ -1,0 +1,10 @@
+{
+  "description": "A digital marketplace connecting Uttar Pradesh artisans with customers to discover, showcase, and sell authentic ODOP products across India.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
